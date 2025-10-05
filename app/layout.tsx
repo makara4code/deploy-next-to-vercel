@@ -4,6 +4,7 @@ import "./globals.css";
 import { Zap } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import { MobileNav } from "@/components/mobile-nav";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -75,12 +76,16 @@ export default function RootLayout({
                 </Link>
               </nav>
 
-              <div className="flex items-center space-x-4">
+              {/* Desktop Action Buttons */}
+              <div className="hidden md:flex items-center space-x-4">
                 <Button variant="ghost" size="sm">
                   Sign In
                 </Button>
                 <Button size="sm">Get Started</Button>
               </div>
+
+              {/* Mobile Navigation */}
+              <MobileNav />
             </div>
           </div>
         </header>
